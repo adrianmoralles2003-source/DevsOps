@@ -1,3 +1,5 @@
 Nombre = str(input("Ingresa tu nombre: "))
 
-print("Hola, "+Nombre)
+Nombre_Mayus = Nombre.upper()
+
+print(f"¡HOLA {Nombre_Mayus}!")
