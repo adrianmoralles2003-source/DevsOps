@@ -9,3 +9,6 @@ def resta(a, b):
 
 def multiplicar(a, b):
     return a * b
+
+def cuadrado(a):
+    return a * a
