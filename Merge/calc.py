@@ -12,3 +12,9 @@ def multiplicar(a, b):
 
 def cuadrado(a):
     return a * a
+
+def dividir(a, b):
+    return a / b
+
+def media(a, b):
+    return (a + b) / 2
